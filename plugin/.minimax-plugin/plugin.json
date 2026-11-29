@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "photo-story-card",
+  "displayName": "图文卡片生成器",
+  "version": "1.1.0",
+  "description": "把照片排成 3:4 白底图文卡：上照片、下短文案、再一行日期；横竖构图自适应；支持中文+藏文对照。",
+  "author": "Peanut2026",
+  "icon": "icon.png",
+  "category": "Social Media",
+  "exampleQueries": [
+    "把这张照片做成小红书卡片",
+    "做成 3:4 图文卡，配一句有故事感的文案",
+    "做成中藏对照的图文卡"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": [
+    "skills/photo-story-card/SKILL.md"
+  ]
+}
